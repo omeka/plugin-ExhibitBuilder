@@ -22,7 +22,7 @@ echo item_search_filters();
 <?php echo pagination_links(); ?>
 
 <div class="table-responsive">
-	<table id="exhibits" class="full">
+	<table id="exhibits" class="full" aria-labelledby="content-heading">
 	    <thead>
 	    <tr>
 	        <?php
