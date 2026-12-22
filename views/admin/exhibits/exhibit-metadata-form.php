@@ -158,7 +158,9 @@
         <button type="submit" id="choose-cover-image"><?php echo __('Choose'); ?></button>
       </div>
     </div>
-    <div id="cover-image-panel-loading"><span class="spinner"></span></div>
+    <div id="cover-image-panel-loading">
+        <span class="spinner" role="img" aria-label="<?php echo html_escape(__('Loading')); ?>"></span>
+    </div>
 </div>
 <script type="text/javascript" charset="utf-8">
     jQuery(document).ready(function(){

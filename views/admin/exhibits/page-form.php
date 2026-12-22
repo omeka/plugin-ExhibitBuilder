@@ -157,7 +157,9 @@ echo head(array('title'=> $title, 'bodyclass'=>'exhibits'));
             <button type="submit" id="apply-attachment"><?php echo __('Apply'); ?></button>
         </div>
     </div>
-    <div id="attachment-panel-loading"><span class="spinner"></span></div>
+    <div id="attachment-panel-loading">
+        <span class="spinner" role="img" aria-label="<?php echo html_escape(__('Loading')); ?>"></span>
+    </div>
 </div>
 <script type="text/javascript">
 jQuery(document).ready(function () {
