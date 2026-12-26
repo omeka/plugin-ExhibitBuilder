@@ -15,8 +15,8 @@
                 <?php echo $this->formLabel('slug', __('Slug')); ?>
             </div>
             <div class="five columns omega inputs">
-                <p class="explanation"><?php echo __('No spaces or special characters allowed'); ?></p>
-                <?php echo $this->formText('slug', $exhibit->slug); ?>
+                <p class="explanation" id="slug-explanation"><?php echo __('No spaces or special characters allowed'); ?></p>
+                <?php echo $this->formText('slug', $exhibit->slug, ['aria-describedby' => 'slug-explanation']); ?>
             </div>
         </div>
         <div class="field">
@@ -59,8 +59,8 @@
                 <?php echo $this->formLabel('use_summary_page', __('Use Summary Page?')); ?>
             </div>
             <div class="five columns omega inputs">
-                <p class="explanation"><?php echo __("Start the exhibit on the summary page. If unchecked, start on the first exhibit page if it exists."); ?></p>
-                <?php echo $this->formCheckbox('use_summary_page', $exhibit->use_summary_page, array(), array('1', '0')); ?>
+                <p class="explanation" id="use_summary_page-explanation"><?php echo __("Start the exhibit on the summary page. If unchecked, start on the first exhibit page if it exists."); ?></p>
+                <?php echo $this->formCheckbox('use_summary_page', $exhibit->use_summary_page, ['aria-describedby' => 'use_summary_page-explanation'], ['1', '0']); ?>
             </div>
         </div>
         <?php
@@ -88,7 +88,7 @@
                 <?php echo $this->formLabel('cover_image', __('Cover Image')); ?>
             </div>
             <div class="five columns omega inputs">
-                <p class="explanation">
+                <p class="explanation" id="cover_image-explanation">
                   <?php echo __('Choose a file to represent this exhibit. The selected file will serve as the thumbnail for the exhibit.'); ?>
                 </p>
                 <?php echo $this->partial('files/cover-image.php', array('file' => $exhibit->getCoverImage())); ?>

@@ -27,8 +27,8 @@ echo head(array('title'=> $title, 'bodyclass'=>'exhibits'));
             <?php echo $this->formLabel('short_title', __('Menu Link Title')); ?>
             </div>
             <div class="inputs five columns omega">
-            <p class="explanation"><?php echo __('Optionally use a shorter title in the exhibit menu'); ?></p>
-            <?php echo $this->formText('short_title', $exhibit_page->short_title); ?>
+            <p class="explanation" id="short_title-explanation"><?php echo __('Optionally use a shorter title in the exhibit menu'); ?></p>
+            <?php echo $this->formText('short_title', $exhibit_page->short_title, ['aria-describedby' => 'short_title-explanation']); ?>
             </div>
         </div>
         <div class="field">
@@ -36,8 +36,8 @@ echo head(array('title'=> $title, 'bodyclass'=>'exhibits'));
                 <?php echo $this->formLabel('slug', __('Page Slug')); ?>
             </div>
             <div class="inputs five columns omega">
-                <p class="explanation"><?php echo __('No spaces or special characters allowed'); ?></p>
-                <?php echo $this->formText('slug', $exhibit_page->slug); ?>
+                <p class="explanation" id="slug-explanation"><?php echo __('No spaces or special characters allowed'); ?></p>
+                <?php echo $this->formText('slug', $exhibit_page->slug, ['aria-describedby' => 'slug-explanation']); ?>
             </div>
         </div>
         <h2><?php echo __('Page Layout Options'); ?></h2>

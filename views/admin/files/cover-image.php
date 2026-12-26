@@ -1,5 +1,5 @@
 <div class="cover-image-form-elements <?php echo ($file) ? 'attached' : ''; ?>">
-    <p class="explanation">
+    <p class="explanation" id="empty-cover-eplanation">
         <?php echo __("Omeka will use the first attached file as the cover image."); ?>
     </p>
     <?php if ($file):
@@ -20,9 +20,9 @@
         </h5>
         <?php echo $this->formHidden('cover_image_item_id', $file->item_id); ?>
         <?php echo $this->formHidden('cover_image_file_id', $file->id); ?>
-        <button class="edit-cover-image big blue button" type="button"><?php echo __('Change'); ?></button>
+        <button class="edit-cover-image big blue button" type="button" aria-describedby="cover_image-explanation"><?php echo __('Change'); ?></button>
     </div>
     <?php else: ?>
-    <button type="button" class="edit-cover-image big blue button" id="first-time-cover-image"><?php echo __('Change'); ?></button>
+    <button type="button" class="edit-cover-image big blue button" id="first-time-cover-image" aria-describedby="cover_image-explanation empty-cover-eplanation"><?php echo __('Change'); ?></button>
     <?php endif; ?>
 </div>
