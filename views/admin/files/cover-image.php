@@ -11,13 +11,13 @@
     </div>
     <div class="attachment-body">
         <div class="cover-image-background" style="background: url('<?php echo metadata($file, 'square_thumbnail_uri'); ?>') center / cover"></div>
-        <h5>
+        <span class="cover-title">
             #<?php echo html_escape($item->id); ?>:
             <?php if (!metadata($item, 'public')): ?>
             <?php echo '(' . __('Private') . ') '; ?>
             <?php endif; ?>
             <?php echo metadata($item, array('Dublin Core', 'Title')); ?>
-        </h5>
+        </span>
         <?php echo $this->formHidden('cover_image_item_id', $file->item_id); ?>
         <?php echo $this->formHidden('cover_image_file_id', $file->id); ?>
         <button id="cover_image" class="edit-cover-image big blue button" type="button" aria-describedby="cover_image-explanation"><?php echo __('Change'); ?></button>

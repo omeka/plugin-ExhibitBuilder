@@ -587,6 +587,12 @@
     height: auto;
 }
 
+.cover-title {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 1rem;
+}
+
 #cover-image {
     margin-bottom: 0;
 }
