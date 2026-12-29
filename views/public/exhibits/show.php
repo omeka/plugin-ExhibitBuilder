@@ -27,7 +27,7 @@ echo head(array(
     </div>
 </div>
 
-<nav id="exhibit-pages">
+<nav id="exhibit-pages" aria-label="<?php echo __('%s pages', metadata('exhibit', 'title')); ?>">
     <h4><?php echo exhibit_builder_link_to_exhibit($exhibit); ?></h4>
     <?php echo exhibit_builder_page_tree($exhibit, $exhibit_page); ?>
 </nav>

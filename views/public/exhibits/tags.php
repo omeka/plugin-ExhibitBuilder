@@ -4,7 +4,7 @@ echo head(array('title' => $title, 'bodyclass' => 'exhibits tags'));
 ?>
 <h1><?php echo $title; ?></h1>
 
-<nav class="navigation exhibit-tags" id="secondary-nav">
+<nav class="navigation exhibit-tags" id="secondary-nav" aria-label="<?php echo __('Exhibits'); ?>">
     <?php echo nav(array(
             array(
                 'label' => __('Browse All'),

@@ -22,7 +22,7 @@
 $pageTree = exhibit_builder_page_tree();
 if ($pageTree):
 ?>
-<nav id="exhibit-pages">
+<nav id="exhibit-pages" aria-label="<?php echo __('%s pages', metadata('exhibit', 'title')); ?>">
     <?php echo $pageTree; ?>
 </nav>
 <?php endif; ?>
