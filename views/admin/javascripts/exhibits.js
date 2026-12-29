@@ -480,7 +480,7 @@ Omeka.ExhibitBuilder = {};
             var coverImage;
             event.preventDefault();
 
-            if($(this).prop('id') == 'first-time-cover-image'){
+            if($(this).hasClass('first-time-cover-image')) {
                 coverImagePanel
                     .removeClass('editing-cover-image')
                     .removeClass('editing-selection')
