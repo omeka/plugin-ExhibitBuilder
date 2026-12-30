@@ -28,7 +28,7 @@ class ExhibitBuilder_View_Helper_ExhibitFormAttachments extends Zend_View_Helper
                 )
             );
         }
-        $html .= '<div class="add-item button">Add Item</div>';
+        $html .= '<button type="button" class="add-item button">Add Item</button>';
         $html .= '</div>';
         return $html;
     }
