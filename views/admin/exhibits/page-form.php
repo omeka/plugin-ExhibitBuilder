@@ -83,9 +83,9 @@ echo head(array('title'=> $title, 'bodyclass'=>'exhibits'));
         endforeach;
         ?>
         <div class="add-block">
-            <h2><?php echo __('New Block'); ?></h2>
-            <div class="layout-select" role="group" aria-labelledby="select-layout-heading">
-                <h3 id="select-layout-heading"><?php echo __('Select layout'); ?></h3>
+            <h3><?php echo __('New Block'); ?></h3>
+            <fieldset class="layout-select" role="group" aria-labelledby="select-layout-heading">
+                <legend><h4><?php echo __('Select layout'); ?></h4></legend>
                 <div class="layout-thumbs">
                 <?php
                     $layouts = ExhibitLayout::getLayouts();
@@ -111,7 +111,7 @@ echo head(array('title'=> $title, 'bodyclass'=>'exhibits'));
                 <div id="layout-sr-alert-repeat" aria-live="polite" class="sr-only"></div>
                 <button type="button" class="add-link big button" disabled><?php echo __('Add new content block'); ?></button>
                 </div>
-            </div>
+            </fieldset>
         </div>
     </fieldset>
     </div>

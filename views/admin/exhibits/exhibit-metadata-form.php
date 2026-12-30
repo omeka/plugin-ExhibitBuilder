@@ -1,7 +1,7 @@
 <form id="exhibit-metadata-form" method="post" class="exhibit-builder">
     <section class="seven columns alpha">
     <fieldset>
-        <legend><?php echo __('Exhibit Metadata'); ?></legend>
+        <legend><h2><?php echo __('Exhibit Metadata'); ?></h2></legend>
         <div class="field">
             <div class="two columns alpha">
                 <?php echo $this->formLabel('title', __('Title')); ?>
@@ -96,7 +96,7 @@
         </div>
     </fieldset>
     <fieldset>
-        <legend><?php echo __('Pages'); ?></legend>
+        <legend><h2><?php echo __('Pages'); ?></h2></legend>
         <div id="pages-list-container">
             <?php if (!$exhibit->TopPages): ?>
                 <p><?php echo __('There are no pages.'); ?></p>

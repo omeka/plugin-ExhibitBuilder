@@ -9,12 +9,12 @@ $stem = $block->getFormStem() . "[attachments][{$index}]";
 ?>
 <div class="attachment" data-attachment-index="<?php echo html_escape($index); ?>">
     <div class="attachment-header">
-        <h5>
+        <span class="attachment-title">
             <?php if (!metadata($item, 'public')): ?>
             <?php echo '(' . __('Private') . ') '; ?>
             <?php endif; ?>
             <?php echo metadata($item,'rich_title', array('no_escape' => true)); ?>
-        </h5>
+        </span>
         <button class="delete-element" type="button" title="<?php echo __('Delete'); ?>"></button>
         <button class="undo-delete" type="button" title="<?php echo __('Undo delete'); ?>"></button>
     </div>
