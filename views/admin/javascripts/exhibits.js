@@ -412,9 +412,12 @@ Omeka.ExhibitBuilder = {};
                         event.preventDefault();
                         $(document).scrollTop(0);
                         $.each(response.messages, function (key, value) {
-                            var message = '<span class="error page-validate-message">' + value + '</span>';
-                            jQuery('#' + key).after(message)
+                            var invalidInput = jQuery('#' + key);
+                            invalidInput.attr('aria-describedby', key + '-error');
+                            var message = '<span class="error page-validate-message" id="' + key + '-error">' + value + '</span>';
+                            invalidInput.after(message)
                                 .parent().effect('shake', {distance: 10});
+                            invalidInput.focus();
                         });
                     }
                 }
